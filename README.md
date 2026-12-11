@@ -43,13 +43,9 @@ python demo_qstmp.py --bits 4
 ```
 
 Defaults: 10 images, 20 iterations, sampling ratio 0.8, noise standard deviation
-0.1, damping 1.0 and seed 2026.
+0.1, damping 1.0.
 
-For 1-bit quantization:
-
-```bash
-python demo_qstmp.py --bits 1 --beta 0.6 --iterations 100
-```
+You may need to tune the damping factor to achieve stable convergence.
 
 To save figures on a server without a display:
 
