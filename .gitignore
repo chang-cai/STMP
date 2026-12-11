@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+checkpoints/*.pth
+checkpoints/*.pt
+outputs/
+build/
+*.so
